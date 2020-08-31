@@ -1,3 +1,5 @@
+# Current features details
+
 This page contains the current features of NX Enhancer, the same from the front page, but with more details and explanations.
 
 ## Logs page:
