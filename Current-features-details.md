@@ -1,6 +1,6 @@
 This page contains the current features of NX Enhancer, the same from the front page, but with more details and explanations.
 
-### Logs page:
+## Logs page:
 
 - An Allow/Deny button in the logs that make it possible to add an exception or block a domain without needing to copy, switch pages, and paste.   
 ![Allow and Deny butttons](https://i.imgur.com/3XNMUi1.png)    
@@ -19,14 +19,14 @@ You can either manually type (or paste) domains, or click on the new "Hide" butt
 - Show the query's absolute time (HH:MM:SS) along with the relative time ("a minute ago", "few seconds ago").   
 ![Absolute time](https://i.imgur.com/KMtc55K.png)    
 
-### Privacy page:
+## Privacy page:
 
 - Hide the list of blocklists enabled and adds a button to unhide them if needed. This is good for people with a long list of blocklists added.   
 ![Hidden lists](https://i.imgur.com/8b70mXH.png)    
 
 - Sort alphabetically the list of blocklists in the "Add a blocklist" screen.
 
-### Security page:
+## Security page:
 
 - Hide the list of added TLDs. It behaves the exact same way as the one in the Privacy page.
 
@@ -35,7 +35,7 @@ You can either manually type (or paste) domains, or click on the new "Hide" butt
 This will take around 30 seconds to finish, but it can take much less, depending on your connection's latency. During the process, a modal dialog will popup with instructions:    
 ![Please wait modal](https://i.imgur.com/ugkRMZs.png)
 
-### Allowlist/Denylist pages:
+## Allowlist/Denylist pages:
 
 - Ability to add a description to each domain in the deny/allow lists.   
 ![Description input](https://i.imgur.com/TqlKWxr.png)    
@@ -48,7 +48,7 @@ Just click on the "Add a description" message, input the description/label you w
 ![Stylish domains](https://i.imgur.com/czNmQqB.png)
 ![Styling options](https://i.imgur.com/Iiernta.png)
 
-### Settings page:
+## Settings page:
 
 - Ability to export/import all settings from/to a config.   
 ![Export/import buttons](https://i.imgur.com/2oEl8t2.png)    
