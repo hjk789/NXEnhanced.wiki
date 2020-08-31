@@ -52,7 +52,11 @@ Just click on the "Add a description" message, input the description/label you w
 
 - Ability to export/import all settings from/to a config.   
 ![Export/import buttons](https://i.imgur.com/2oEl8t2.png)    
+
 All settings and entries from the Security, Privacy, Parental Control, Denylist, Allowlist and Settings pages are exported into a .json file named after the exported config id. You can freely rename the file. The file will appear in your browser like a downloaded file, so what exactly happens will depend on your browser's settings for downloads.    
+
 When you import a config, the settings from the file are *merged* with the current config settings, it doesn't *replace* them. If you want to replace the config, you should remove the old settings, or create a new config, and then import from the file.   
+
 Any items that you normally add by clicking an "Add" button or domains in the allowlist/denylist won't be imported in the exact same order they were exported, because NextDNS doesn't accept a group of items to be added in one go, so every item need to be added one by one, this means that for every item, a new connection need to be made, and each connection finishes in it's own time, which makes the first connection not necessarily be the first to finish.     
+
 It can happen that an item or two aren't imported because of a network or timing issue. In that case, you can manually add the missing items or import again. You can reimport any number of times, no items are duplicated by doing this.
