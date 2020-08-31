@@ -53,7 +53,7 @@ Just click on the "Add a description" message, input the description/label you w
 - Ability to export/import all settings from/to a config.   
 ![Export/import buttons](https://i.imgur.com/2oEl8t2.png)    
 
-All settings and entries from the Security, Privacy, Parental Control, Denylist, Allowlist and Settings pages are exported into a .json file named after the exported config id. You can freely rename the file. The file will appear in your browser like a downloaded file, so what exactly happens will depend on your browser's settings for downloads.    
+All settings and entries from the Security, Privacy, Parental Control, Denylist, Allowlist and Settings pages are exported to a .json file named after the exported config id. You can freely rename the file. The file will appear in your browser like a downloaded file, so what exactly happens will depend on your browser's settings for downloads.    
 
 When you import a config, the settings from the file are *merged* with the current config settings, it doesn't *replace* them. If you want to replace the config, you should remove the old settings, or create a new config, and then import from the file.   
 
