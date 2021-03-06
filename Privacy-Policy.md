@@ -1,6 +1,6 @@
 NX ENHANCED DOES NOT COLLECT AND DOES NOT SEND YOUR DATA TO THIRD-PARTIES, IT ALSO DOES NOT INCLUDE ANY KIND OF TRACKING OR ANALYTICS IN THE CODE.
 
-NX Enhanced (this extension) gets and sends data from and to only `api.nextdns.io`, which is the official REST API server used by NextDNS' site itself (my.nextdns.io). For example, manually adding a domain to the allowlist is the exact same thing as clicking NX Enhanced's "Allow domain" button.
+NX Enhanced (this extension) gets and sends data from and to only `api.nextdns.io`, which is NextDNS' official REST API server used by NextDNS' website itself (my.nextdns.io). For example, manually adding a domain to the allowlist is the exact same thing as clicking NX Enhanced's "Allow domain" button.
 
 The only purpose to all data it gets is to show it on the page or exporting to a local file by clicking the "Export this config" button in the Settings page, in both cases never being sent, so every use is totally local.
 
@@ -12,4 +12,4 @@ The data sent is each individual setting state (enabled or disabled), the specif
 
 NX Enhanced's settings for it's own features are stored in the extension's local storage provided by the browser. Each extension storage is isolated from the other, so one extension can't access another extension's settings. These settings include each individual setting state (enabled or disabled), the descriptions added for each domain in the allowlist and denylist, and the list of domains to hide from the logs. None of these settings are sent. All of these settings can be exported to a local file if desired.
 
-NX Enhanced's source code is open, so at any moment you can view the code to know what it does and how, either by unpacking the downloaded extension package or by viewing it at it's GitHub repository in github.com/hjk789/NXEnhanced.
+NX Enhanced's source code is open, so at any moment you can view the code to know what it does and how, either by unpacking the downloaded extension package or by viewing it at it's GitHub repository on github.com/hjk789/NXEnhanced.
