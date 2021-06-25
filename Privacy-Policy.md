@@ -1,4 +1,4 @@
-NX ENHANCED DOES NOT COLLECT AND DOES NOT SEND YOUR DATA TO THIRD-PARTIES, IT ALSO DOES NOT INCLUDE ANY KIND OF TRACKING OR ANALYTICS IN THE CODE.
+NX ENHANCED DOES NOT COLLECT AND DOES NOT SEND YOUR DATA TO THIRD-PARTIES, IT ALSO DOES NOT INCLUDE ANY KIND OF TRACKING OR ANALYTICS IN THE CODE. IT ALSO DOES NOT AND WILL NOT HAVE ACCESS TO YOUR EMAIL OR PASSWORD.
 
 NX Enhanced (this extension) gets and sends data from and to only `api.nextdns.io`, which is NextDNS' official REST API server used by NextDNS' website itself (my.nextdns.io). For example, manually adding a domain to the allowlist is the exact same thing as clicking NX Enhanced's "Allow domain" button.
 
