@@ -2,4 +2,4 @@ Like any of my projects? Consider supporting the developer by making a donation 
 
 Donate through Ko-fi with PayPal or card:
 
-[![ko-fi](https://raw.githubusercontent.com/hjk789/NXEnhanced/master/WebExtension/imgs/kofi.png)](https://ko-fi.com/hjk789)    
+[![ko-fi](https://raw.githubusercontent.com/hjk789/Userscripts/master/YouTube-Clickbait-Buster/WebExtension/imgs/kofi.png)](https://ko-fi.com/hjk789)    
